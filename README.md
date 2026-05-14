@@ -62,6 +62,9 @@ El ruteo se realizó hacia el puente USB-UART (CH552/BL702) integrado en el Dock
 
 \## 🔬 Verificación y Pruebas
 
+<img width="1864" height="485" alt="Captura de pantalla 2026-05-14 112032" src="https://github.com/user-attachments/assets/5a65e4c3-dabe-4302-b278-b1a6e05331cc" />
+
+
 El diseño superó dos fases estrictas de verificación:
 
 1\. \*\*Simulación (Unit \& Integration Testing):\*\* Uso de Icarus Verilog y visualización de formas de onda en EPWave para comprobar la sincronización del \*baud tick\* y el comportamiento de los punteros (`read\_ptr`, `write\_ptr`) de la memoria FIFO.
