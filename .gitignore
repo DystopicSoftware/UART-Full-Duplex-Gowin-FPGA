@@ -1,0 +1,6 @@
+# Ignorar carpetas de compilacion de Gowin
+impl/
+sim/
+*.log
+*.bak
+*.tmp
